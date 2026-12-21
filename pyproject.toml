@@ -32,6 +32,7 @@ plots = ["matplotlib>=3.7", "pillow>=10.0"]
 tables = ["pandas>=2.0"]
 parallel = ["joblib>=1.3"]
 notebooks = ["jupyterlab>=4.0", "matplotlib>=3.7", "pandas>=2.0", "pillow>=10.0"]
+paper = ["jupyterlab>=4.0", "matplotlib>=3.7", "pandas>=2.0", "joblib>=1.3"]
 dev = [
     "pytest>=7.4",
     "ruff>=0.4",

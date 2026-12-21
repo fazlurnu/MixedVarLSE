@@ -57,7 +57,7 @@ have.
 
 The Gaussian process follows Pelamatti, Brevault, Balesdent, Talbi & Guerin (2020),
 *Overview and Comparison of Gaussian Process-Based Surrogate Models for Mixed Continuous
-and Discrete Variables* (`references/GP2.pdf`), keeping its notation and equation numbers
+and Discrete Variables*, keeping its notation and equation numbers
 so the code and the paper read side by side. All five of its methods are implemented and
 interchangeable:
 
@@ -118,10 +118,9 @@ mvlse/
   cli.py           python -m mvlse
   problems/        the benchmark surfaces
 docs/              FORMULA_SHEET.md, CHOOSING.md, FINDINGS.md
-examples/          custom_blackbox.ipynb — how to run it on your own function
-                   opencdarr_blackbox.ipynb, blueskycdarr_blackbox.ipynb — two simulators, one study
-tests/             148 tests
-references/        GP2.pdf, bayes-safety-val.pdf
+examples/          quickstart.ipynb — how to run it on your own function
+paper/             the TRC paper: figures notebook, data, campaign scripts
+tests/             162 tests
 ```
 
 ---
@@ -161,26 +160,30 @@ python -m mvlse compare himmelblau_flip --active --budget 120
 ```
 
 The CLI drives the built-in benchmarks. For your own problem, declare a `DesignSpace` and
-call `run_lse` — see [examples/custom_blackbox.ipynb](examples/custom_blackbox.ipynb).
+call `run_lse` — see [examples/quickstart.ipynb](examples/quickstart.ipynb).
 
 ---
 
 ## Documentation
 
-- **[docs/FORMULA_SHEET.md](docs/FORMULA_SHEET.md)** — every equation of `GP2.pdf` beside
+- **[docs/FORMULA_SHEET.md](docs/FORMULA_SHEET.md)** — every equation of Pelamatti et al. (2020) beside
   the line of code that implements it. Read this next to the paper.
 - **[docs/CHOOSING.md](docs/CHOOSING.md)** — which `method` to use, and the checks worth
   running after any fit.
 - **[docs/FINDINGS.md](docs/FINDINGS.md)** — what the five methods actually do, measured,
   with the caveats.
-- **[examples/custom_blackbox.ipynb](examples/custom_blackbox.ipynb)** — the whole API on a
+- **[examples/quickstart.ipynb](examples/quickstart.ipynb)** — the whole API on a
   user-defined function, including noisy blackboxes, caching and parallel evaluation.
-- **[examples/opencdarr_blackbox.ipynb](examples/opencdarr_blackbox.ipynb)** — a real
-  simulator: the estimator's noise shape, the case for the log scale, MC and rare-event
-  (IPS) blackboxes over OpenCDaRR.
-- **[examples/blueskycdarr_blackbox.ipynb](examples/blueskycdarr_blackbox.ipynb)** — the
-  same study on a second engine (BlueSky dynamics via `blueskycdarr`), with a cross-engine
-  check of the boundary against a 144-condition factorial sweep.
+- **[paper/](paper/)** — the TRC paper's figures, data and campaign scripts.
+
+---
+
+## Paper
+
+`paper/` holds the figures, data and campaign scripts of *Deriving communication, navigation, and
+surveillance requirements from a loss-of-separation target: mixed-variable level-set estimation for
+decentralised UAV separation assurance* (Rahman, Zakaria, Ellerbroek, Hoekstra). See
+[paper/README.md](paper/README.md); cite it with [CITATION.cff](CITATION.cff).
 
 ---
 
@@ -199,10 +202,10 @@ ruff check .
 Pelamatti, J., Brevault, L., Balesdent, M., Talbi, E.-G. & Guerin, Y. (2020). *Overview and
 Comparison of Gaussian Process-Based Surrogate Models for Mixed Continuous and Discrete
 Variables: Application on Aerospace Design Problems.* In *High-Performance Simulation-Based
-Optimization*, Studies in Computational Intelligence 833, 189–224. — `references/GP2.pdf`
+Optimization*, Studies in Computational Intelligence 833, 189–224.
 
 Moss, R. J., Kochenderfer, M. J., Gariel, M. & Dubois, A. *Bayesian Safety Validation for
-Failure Probability Estimation of Black-Box Systems.* — `references/bayes-safety-val.pdf`
+Failure Probability Estimation of Black-Box Systems.* arXiv:2305.02449.
 
 Bryan, B., Schneider, J., Nichol, R., Miller, C., Genovese, C. & Wasserman, L. (2005).
 *Active Learning For Identifying Function Threshold Boundaries.* NeurIPS. — the straddle.

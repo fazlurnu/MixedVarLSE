@@ -14,6 +14,7 @@ dist/
 # run artefacts
 runs/
 *.jsonl
+!paper/data/*.jsonl
 *.gif
 *.png
 !docs/img/*.png
@@ -40,3 +41,6 @@ runs/
 *.docx
 *.pptx
 *.zip
+
+# figures.ipynb output
+paper/figures/
