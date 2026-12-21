@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "mvlse: mixed-variable level-set estimation for black-box simulators"
+version: 0.1.0
+license: MIT
+repository-code: "https://github.com/fazlurnu/MixedVarLSE"
+authors:
+  - family-names: Rahman
+    given-names: Muhammad Fazlur
+preferred-citation:
+  type: article
+  title: "Deriving communication, navigation, and surveillance requirements from a loss-of-separation target: mixed-variable level-set estimation for decentralised UAV separation assurance"
+  authors:
+    - family-names: Rahman
+      given-names: Muhammad Fazlur
+    - family-names: Zakaria
+      given-names: Kemas
+    - family-names: Ellerbroek
+      given-names: Joost
+    - family-names: Hoekstra
+      given-names: Jacco
+  journal: "Transportation Research Part C: Emerging Technologies"
+  status: submitted

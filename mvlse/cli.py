@@ -7,7 +7,7 @@
 
 Your own problem does not go through here — for that, declare a
 :class:`~mvlse.space.DesignSpace` and call :func:`~mvlse.lse.run_lse` directly. See
-``examples/``.
+``examples/quickstart.ipynb``.
 """
 from __future__ import annotations
 

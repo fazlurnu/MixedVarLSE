@@ -12,7 +12,7 @@ private path into the library.
 Three groups:
 
 **The paper's own** (``goldstein``, ``branin``, ``augmented_branin``) — Eqs. (28)-(29),
-(33)-(37) and Table 4 of ``references/GP2.pdf``, unchanged.
+(33)-(37) and Table 4 of Pelamatti et al. (2020), unchanged.
 
 **Ordinal scale/shift** (``branin_mix``, ``wiggly``, ``booth``, ``squares``,
 ``himmelblau``) — a base surface varied across ordinal levels by an affine map,

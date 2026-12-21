@@ -2,10 +2,10 @@
 
 Two families, kept separate because they are cited for different things:
 
-* **Pelamatti et al. (2020),** ``references/GP2.pdf`` — the Branin of Eqs. (28)-(29), its
+* **Pelamatti et al. (2020)** — the Branin of Eqs. (28)-(29), its
   10-dimensional augmentation Eqs. (33)-(35), and the Goldstein polynomial of Eq. (36) with
   the discrete levels of Table 4. These are the paper's own mixed-variable benchmarks.
-* **Moss, Kochenderfer, Gariel & Dubois,** ``references/bayes-safety-val.pdf`` Section IV.A
+* **Moss, Kochenderfer, Gariel & Dubois,** *Bayesian Safety Validation*, Section IV.A
   — Booth, Squares and Himmelblau. There they are *failure regions* of a black-box system,
   written so that ``f <= 0`` is the failure set exactly as the paper defines it.
 
