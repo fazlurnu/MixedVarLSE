@@ -1,6 +1,6 @@
 # Formula sheet
 
-Every equation of `references/GP2.pdf` beside the code that implements it.
+Every equation of Pelamatti et al. (2020) beside the code that implements it.
 
 Equation numbers **(1)–(37)** are the paper's — Pelamatti, Brevault, Balesdent, Talbi &
 Guerin (2020), *Overview and Comparison of Gaussian Process-Based Surrogate Models for
@@ -375,7 +375,7 @@ and a considerable relative offset".
 
 Booth, Squares and Himmelblau are **not** from this paper — they are the toy failure regions
 of Moss, Kochenderfer, Gariel & Dubois, *Bayesian Safety Validation*
-(`references/bayes-safety-val.pdf`, Section IV.A), made mixed-variable here.
+(arXiv:2305.02449, Section IV.A), made mixed-variable here.
 
 → `mvlse/problems/`
 

@@ -23,7 +23,7 @@ feasible region — not where it is smallest.
 
 The Gaussian-process machinery follows Pelamatti, Brevault, Balesdent, Talbi & Guerin
 (2020), *Overview and Comparison of Gaussian Process-Based Surrogate Models for Mixed
-Continuous and Discrete Variables* — ``references/GP2.pdf`` — and keeps its notation and
+Continuous and Discrete Variables*, and keeps its notation and
 equation numbers, so the code and the paper can be read side by side. All five of its
 methods are implemented and interchangeable:
 
